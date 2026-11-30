@@ -1,0 +1,3 @@
+# Repository AI Instructions
+
+For UI/UX/frontend tasks, read `docs/UI-UX-PRO-MAX.md` first. Follow the NEXUS PC CONTROL identity and accessibility rules. Inspect before editing; preserve existing behavior; make focused, reusable, responsive changes. Destructive file/system actions must be explicit and confirmed. Never claim an action succeeded without verification. Run available checks and report accurately.
